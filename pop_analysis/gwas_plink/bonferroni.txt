@@ -1,0 +1,3 @@
+alpha=0.01
+number_of_tests_m=4800771
+bonferroni_threshold=2.08299875166e-09

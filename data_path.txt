@@ -1,0 +1,10 @@
+## 
+
+
+
+
+
+
+reference: "/K/FLOCAD/Bioinfo/Workspace/MarionV/Coccinia_v2/20240304_FINAL_genome/Coccinia_genome_XY.final_20240304.ChrOnly.fasta"
+reference_annotation: "/K/FLOCAD/Bioinfo/Workspace/MarionV/Coccinia_v2/20240507_Eugene_final/Cgrandis.FINAL.gtf"
+
